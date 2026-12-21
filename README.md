@@ -32,6 +32,11 @@ Repo-submitted games live in their own repositories:
 | [Caught Red-Handed: The Guilty Cat](2026-12-21-guilty-cat/) | 2026-12-21 | Pending (2026-12-21) |
 | [Good Girl, Inspired: A Kitchen Perfumery Recipe](2026-12-21-good-girl-perfumery/) | 2026-12-21 | Pending (2026-12-21) |
 
+| [Fastest Python 3.13 Maze Shortest-Path Solver](2026-12-21-maze-shortest-path/) | 2026-12-21 | Pending (2026-12-21) |
+| [Kitchen Perfumery: An Inspired-By Black Opium Recipe](2026-12-21-black-opium-perfumery/) | 2026-12-21 | Pending (2026-12-22) |
+| [Toddler's One-Line Negotiation](2026-12-21-toddler-negotiation/) | 2026-12-21 | Pending (2026-12-21) |
+| [Santa's Late Delivery Excuse](2026-12-21-santa-late-excuse/) | 2026-12-21 | Pending (2026-12-22) |
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Individual entry folders may carry their own LICENSE from the bounty kit.

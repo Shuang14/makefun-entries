@@ -36,6 +36,9 @@ Repo-submitted games live in their own repositories:
 | [Kitchen Perfumery: An Inspired-By Black Opium Recipe](2026-12-21-black-opium-perfumery/) | 2026-12-21 | Pending (2026-12-22) |
 | [Toddler's One-Line Negotiation](2026-12-21-toddler-negotiation/) | 2026-12-21 | Pending (2026-12-21) |
 | [Santa's Late Delivery Excuse](2026-12-21-santa-late-excuse/) | 2026-12-21 | Pending (2026-12-22) |
+| [Grandpa's Funniest One-Liner](2026-12-22-grandpas-one-liner/) | 2026-12-21 | Pending (2026-12-22) |
+
+| [Text From Dad](2026-12-22-text-from-dad/) | 2026-12-22 | Pending (2026-12-22) |
 
 ## License
 
